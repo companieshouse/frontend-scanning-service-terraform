@@ -49,4 +49,14 @@ fes_app_cw_logs = {
     file_path = "/var/log/amazon/ssm"
     log_group_retention = 7
   }
+
+  "catalina.out" = {
+    file_path = "/opt/tomcat/latest/logs"
+    log_group_retention = 7
+  }
+
+  "fes.log" = {
+    file_path = "/opt/tomcat/latest/logs"
+    log_group_retention = 7
+  }
 }
